@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Building Telemetry Event",
+  "type": "object",
+  "required": ["event_id", "building_id", "sensor_type", "event_ts", "reading_value", "unit"],
+  "properties": {
+    "event_id": { "type": "string", "minLength": 1 },
+    "building_id": { "type": "string", "minLength": 1 },
+    "sensor_type": { "type": "string", "enum": ["hvac_kw", "temp_c", "occupancy_count"] },
+    "event_ts": { "type": "string", "minLength": 19 },
+    "reading_value": { "type": "number", "minimum": 0 },
+    "unit": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": true
+}

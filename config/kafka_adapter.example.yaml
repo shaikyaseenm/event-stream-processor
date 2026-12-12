@@ -1,0 +1,19 @@
+# Reference Kafka / Azure Event Hubs Adapter Configuration
+# Copy and populate environment variables when connecting to an external Kafka cluster.
+# Local runs execute against LocalPartitionBroker without external broker dependencies.
+
+broker:
+  mode: local_partitioned_log
+  partitions: 3
+  kafka_reference:
+    bootstrap_servers: "${KAFKA_BOOTSTRAP_SERVERS:-localhost:9092}"
+    security_protocol: SASL_SSL
+    topic: building-telemetry-events
+    consumer_group: telemetry-window-aggregator-v1
+    auto_offset_reset: earliest
+    enable_auto_commit: false
+
+processing:
+  window_minutes: 5
+  allowed_lateness_seconds: 300
+  max_sink_retries: 3
