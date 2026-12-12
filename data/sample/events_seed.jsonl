@@ -1,0 +1,14 @@
+{"event_id": "EVT-001", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:01:00Z", "reading_value": 142.5, "unit": "kW"}
+{"event_id": "EVT-002", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:02:30Z", "reading_value": 150.0, "unit": "kW"}
+{"event_id": "EVT-003", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:04:15Z", "reading_value": 165.5, "unit": "kW"}
+{"event_id": "EVT-002", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:02:30Z", "reading_value": 150.0, "unit": "kW"}
+{"event_id": "EVT-004", "building_id": "BLDG-102", "sensor_type": "temp_c", "event_ts": "2026-02-10T10:01:45Z", "reading_value": 21.8, "unit": "C"}
+{"event_id": "EVT-005", "building_id": "BLDG-102", "sensor_type": "temp_c", "event_ts": "2026-02-10T10:03:50Z", "reading_value": 22.4, "unit": "C"}
+{"event_id": "EVT-006", "building_id": "BLDG-101", "sensor_type": "occupancy_count", "event_ts": "2026-02-10T10:06:00Z", "reading_value": 84, "unit": "persons"}
+{"event_id": "EVT-007", "building_id": "BLDG-101", "sensor_type": "occupancy_count", "event_ts": "2026-02-10T10:07:30Z", "reading_value": 92, "unit": "persons"}
+{"event_id": "EVT-008", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:08:10Z", "reading_value": 171.0, "unit": "kW"}
+{"event_id": "EVT-009", "building_id": "BLDG-102", "sensor_type": "temp_c", "event_ts": "2026-02-10T10:08:45Z", "reading_value": 23.1, "unit": "C"}
+{"event_id": "EVT-010", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:09:20Z", "reading_value": 168.0, "unit": "kW"}
+{"event_id": "EVT-LATE", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T09:40:00Z", "reading_value": 120.0, "unit": "kW"}
+{"event_id": "EVT-BAD-SCHEMA", "building_id": "BLDG-101", "sensor_type": "hvac_kw", "event_ts": "2026-02-10T10:09:30Z", "reading_value": -15.0, "unit": "kW"}
+{invalid-json-payload-missing-quotes
